@@ -3,12 +3,14 @@
 </h1>
 
 <p align="center">
-  <a href="#快速开始">快速开始</a> &nbsp;·&nbsp; <a href="#五个技能">技能</a> &nbsp;·&nbsp; <a href="#研究示例">示例</a> &nbsp;·&nbsp; <a href="skills/5-skill-research-workflow.md">流程规范</a>
+  <a href="#快速开始">快速开始</a> &nbsp;·&nbsp; <a href="#五个技能">技能</a> &nbsp;·&nbsp; <a href="#研究示例">示例</a> &nbsp;·&nbsp; <a href="docs/deep-learning-research-sop.md">深度学习科研 SOP</a> &nbsp;·&nbsp; <a href="skills/5-skill-research-workflow.md">流程规范</a>
 </p>
 
 **Research Skill** 是一组供 AI 助手使用的中文研究指令。五个 Skill 帮你核对论文中的证据、提出可检验的假设，并在实验后追踪哪些结论成立、哪些问题仍待验证。
 
 每一步都保留来源和证据位置。回看一个研究想法时，你可以追溯到提出它的那张图、那段原文或那次实验。
+
+准备开展一个深度学习项目？[深度学习科研 SOP｜从确定方向到论文投稿](docs/deep-learning-research-sop.md) 按八个阶段列出参考用时、任务和验收标准，附文献分析表、Idea 筛选表和投稿前检查清单。
 
 ## 快速开始
 
